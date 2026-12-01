@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ecd11310-1c05-4851-80d3-03aa5f81ffcc",
+  "path": "stitch__react-components",
+  "path_key": "stitch__react-components",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-build\\skills\\react-components",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6eaa81e3-6dfe-437f-822f-81a8e99d27a2",
+  "path": "remotion",
+  "path_key": "remotion",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-build\\skills\\remotion",
+    "branch": null
+  }
+}

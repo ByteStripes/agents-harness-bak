@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f32af49-0eb2-4554-8f6e-31cb0264bcaa",
+  "path": "taste-design",
+  "path_key": "taste-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-utilities\\skills\\taste-design",
+    "branch": null
+  }
+}

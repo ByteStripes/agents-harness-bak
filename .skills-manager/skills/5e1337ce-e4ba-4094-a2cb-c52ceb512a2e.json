@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e1337ce-e4ba-4094-a2cb-c52ceb512a2e",
+  "path": "design-md",
+  "path_key": "design-md",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-utilities\\skills\\design-md",
+    "branch": null
+  }
+}

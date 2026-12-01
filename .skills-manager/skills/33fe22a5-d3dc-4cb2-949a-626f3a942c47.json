@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "33fe22a5-d3dc-4cb2-949a-626f3a942c47",
+  "path": "shadcn-ui",
+  "path_key": "shadcn-ui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-build\\skills\\shadcn-ui",
+    "branch": null
+  }
+}

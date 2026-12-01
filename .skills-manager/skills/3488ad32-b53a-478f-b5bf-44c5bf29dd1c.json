@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3488ad32-b53a-478f-b5bf-44c5bf29dd1c",
+  "path": "stitch-loop",
+  "path_key": "stitch-loop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-utilities\\skills\\stitch-loop",
+    "branch": null
+  }
+}

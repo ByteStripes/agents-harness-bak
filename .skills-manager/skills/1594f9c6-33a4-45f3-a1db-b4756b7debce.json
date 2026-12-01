@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "1594f9c6-33a4-45f3-a1db-b4756b7debce",
+  "path": "stitch__react-native",
+  "path_key": "stitch__react-native",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-build\\skills\\react-native",
+    "branch": null
+  }
+}

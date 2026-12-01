@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "30dfb0b1-21ef-45a8-bb38-19c25bad05d5",
+  "path": "stitch__extract-static-html",
+  "path_key": "stitch__extract-static-html",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/google-labs-code/stitch-skills",
+    "subpath": "plugins\\stitch-design\\skills\\extract-static-html",
+    "branch": null
+  }
+}
