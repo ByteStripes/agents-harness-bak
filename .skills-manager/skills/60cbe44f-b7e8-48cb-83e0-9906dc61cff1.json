@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60cbe44f-b7e8-48cb-83e0-9906dc61cff1",
+  "path": "cua-driver",
+  "path_key": "cua-driver",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
